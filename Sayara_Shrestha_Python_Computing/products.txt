@@ -1,0 +1,8 @@
+1,SkinCleanser,Cetaphil,127,1200.0,Switzerland
+2,Sunscreen,Aqualogica,228,118.0,India
+3,MoisturizingCream,HPPCL,96,450.0,Nepal
+4,CleansingGel,Davroe,273,450.0,Australia
+5,FacialTreatmentEssence,SK-II,52,3000.0,Japan
+6,RiceToner,I'mFrom,172,8000.0,Korea
+7,SupermudClearingTreatment,GlamGlow,150,3000.0,USA
+8,Nier,SomeBrand,237,123.0,France
